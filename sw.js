@@ -2,8 +2,8 @@
 // - หน้าแอปโหลดจากเน็ตก่อนเสมอ (ได้เวอร์ชันล่าสุดทันทีที่อัปโหลดขึ้น GitHub)
 // - ถ้าไม่มีเน็ต จะเปิดหน้าแอปที่เก็บไว้ล่าสุดแทน
 // - ไม่แตะการรับส่งข้อมูลกับ Google Apps Script
-const CACHE = 'meeting-app-v1';
-const SHELL = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
+const CACHE = 'meeting-app-v2';
+const SHELL = ['./', './index.html', './manifest.json', './logo.png', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
